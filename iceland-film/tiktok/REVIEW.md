@@ -22,6 +22,7 @@ Files: `exports/iceland_tiktok_30s.mp4` (with music) and `exports/iceland_tiktok
 
 1. Place tags were 42 px; raised to 48 px for phones.
 2. First render: −11 LUFS, and the breath before the drop was filled by the riser and the impact's swell (−6 dB, so the drop did not stand out). Fixed: the riser stops 0.35 s early, the drop uses the instant impact, the title uses the swelling one, and the bed is 3 dB lower.
+3. Final render: −13.1 LUFS, −1.1 dBFS peak; the breath before the drop measures −43 dB and the drop lands at −7 dB. The no-music file measures −11.5 LUFS.
 
 ## Weakest points
 
