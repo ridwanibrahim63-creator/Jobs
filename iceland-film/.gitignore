@@ -4,3 +4,9 @@ stills/
 __pycache__/
 inspiration/*.mp4
 exports/*.mp4
+tiktok/assets/shots/*.mp4
+tiktok/renders/
+tiktok/.hyperframes/
+tiktok/node_modules/
+exports/*/
+exports/.*

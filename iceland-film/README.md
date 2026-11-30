@@ -7,8 +7,10 @@ iceland-film/
 ├── edit.py        picture: timeline, speed ramps, reframing, grade, title, transitions
 ├── score.py       original score + sound design, synthesised with numpy (no samples)
 ├── assets/        Cormorant Garamond roman + italic (SIL OFL) for the title
-├── docs/          01 footage inventory · 02 reference analysis · 03 timeline · 04 QC report
-├── output/        iceland_winter_road_trip_9x16.mp4
+├── docs/          01 inventory · 02 reference breakdown · 03 timeline · 04 QC report · 05 shot ranking
+├── inspiration/   reference TikToks (git-ignored)
+├── exports/       final video (git-ignored)
+├── output/        working renders
 ├── stills/        photos used in the cut (git-ignored; matched by name like the clips)
 └── build/         intermediates (git-ignored)
 ```

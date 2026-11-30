@@ -1,0 +1,29 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #hook-text {
+      position: absolute; left: 120px; right: 120px; top: 330px;
+      text-align: center; font-family: "Inter", sans-serif; font-weight: 900;
+      font-size: 104px; line-height: 1.0; letter-spacing: -0.02em; color: #F7F5F0;
+      text-shadow: 0 3px 22px rgba(8, 14, 22, 0.55), 0 1px 3px rgba(8, 14, 22, 0.35);
+    }
+    #hook-text .w { display: inline-block; }
+    #hook-text .accent { color: #8EEBEC; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hook-text" class="clip" data-start="0" data-duration="2.4" data-track-index="0">
+      <div><span class="w" id="hook-w1">This</span> <span class="w" id="hook-w2">place</span></div>
+      <div><span class="w" id="hook-w3">doesn't</span> <span class="w" id="hook-w4">look</span></div>
+      <div><span class="w accent" id="hook-w5">real.</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // lines 1-2 are on frame 0 (the thumbnail); "real." lands on beat 1
+    tl.fromTo("#hook-w5", { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "expo.out" }, 0.6);
+    tl.to(["#hook-w1", "#hook-w2", "#hook-w3", "#hook-w4", "#hook-w5"],
+      { opacity: 0, filter: "blur(8px)", duration: 0.13, ease: "power2.in", stagger: 0.02 }, 2.2);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

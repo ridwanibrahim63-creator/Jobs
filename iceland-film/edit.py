@@ -119,6 +119,75 @@ SHOTS = [
 TITLE_IN, TITLE_OUT = 90, 180     # frames: on at beat 5, off (hard) two beats into the next shot
 
 
+# ---------------------------------------------------------------- 30 s TikTok cut
+# 50 beats at 100 BPM = 30.0 s. Picture only: the HyperFrames project in tiktok/
+# lays these shots out as clips and adds the type, the sound effects and the mix.
+VIRAL = [
+ # HOOK 0.0-2.4: frame 0 is the thumbnail; the hook line holds across the strobe
+ dict(id=1,  name="hook-ice-curtain", src="DJI_0127", beats=2,
+      time=[(0, .4), (1, 1.9)], crop=[(0, .50, .5, 1), (5, .57, .5, 1)], fix=dict(exp=.93, con=1.06)),
+ flash(1, "copy_19AB", 7.0, cx=.53),
+ flash(2, "IMG_2701", 0, still=True, fix=dict(sat=.88)),
+ flash(3, "DJI_0123", 46.0, cx=.58, fix=dict(con=1.06)),
+ flash(4, "IMG_2014", 0, still=True, cx=.56, fix=dict(sat=.92)),
+ flash(5, "DJI_0118", 58.2, cx=.64),
+ flash(6, "IMG_1900", 0, still=True, fix=dict(sat=1.05)),
+ # TITLE 2.4-6.0
+ dict(id=4,  name="road-hyperlapse", src="DJI_0103", beats=4,
+      time=[(0, 12), (.3, 21), (.6, 27), (1, 31)],
+      crop=[(12, .50, .5, 1), (33.5, .52, .5, 1)], fix=dict(con=1.04), interp=2, flash=True),
+ photo(34, "drone-setup", "DSCF9120", [(0, .5, .56, 1.0), (1, .52, .58, 1.1)], dict(con=1.03)),
+ # THE TRIP 6.0-21.6: two beats a shot
+ dict(id=5,  name="takeoff-reveal",  src="DJI_0118", beats=2,
+      time=[(0, 1.0), (1, 3.6)],
+      crop=[(0, .43, .5, 1), (1.5, .43, .5, 1), (3, .48, .5, 1), (5, .60, .5, 1)], fix={}),
+ dict(id=18, name="car-follow",      src="DJI_0102", beats=2,
+      time=[(0, 1.4), (1, 4.4)], crop=[(0, .58, .5, 1), (3.3, .62, .5, 1), (6.7, .69, .5, 1)],
+      fix=dict(con=1.04)),
+ photo(30, "watch-compass", "DSCF9166", [(0, .47, .52, 1.22), (1, .47, .52, 1.36)], dict(con=1.04)),
+ dict(id=9,  name="arms-open",       src="DJI_0123", beats=2,
+      time=[(0, 11.7), (1, 12.9)],
+      crop=[(11.7, .39, .5, 1), (12, .36, .5, 1), (12.6, .29, .5, 1), (12.9, .26, .5, 1)],
+      fix=dict(exp=.86, sat=.82, temp=.03)),
+ dict(id=24, name="glacier-arms",    src="IMG_2687_2", beats=2,
+      time=[(0, 5.1), (1, 6.3)], crop=[(5.1, .5, .40, 1.55), (5.5, .5, .43, 1.3), (6.3, .5, .5, 1.0)],
+      fix=dict(sat=.88)),
+ photo(35, "snowmobile-convoy", "IMG_2014", [(0, .55, .5, 1.0), (1, .58, .49, 1.12)], dict(sat=.92)),
+ dict(id=20, name="kerid-crater",    src="copy_19AB", beats=3,
+      time=[(0, 4.0), (1, 8.4)], crop=[(0, .53, .5, 1)], fix=dict(con=1.04)),
+ dict(id=21, name="seljalandsfoss",  src="IMG_2600", beats=2,
+      time=[(0, 4.6), (1, 5.8)], crop=[(0, .5, .5, 1)], fix=dict(con=1.04)),
+ photo(32, "huddle", "IMG_2701", [(0, .5, .5, 1.0), (1, .5, .5, 1.1)], dict(sat=.88)),
+ photo(33, "crew-truck", "IMG_2707", [(0, .40, .5, 1.0), (1, .61, .5, 1.0)], dict(sat=.88)),
+ dict(id=10, name="gullfoss-reveal", src="DJI_0131", beats=3,
+      time=[(0, 8.0), (.4, 11.8), (1, 15.0)],
+      crop=[(5, .72, .5, 1), (9, .62, .5, 1), (12, .50, .5, 1), (15, .36, .5, 1), (16, .33, .5, 1)],
+      fix=dict(con=1.05), interp=4),
+ dict(id=13, name="canyon-glide",    src="DJI_0127", beats=2,
+      time=[(0, 13.6), (1, 16.2)], crop=[(13.5, .62, .5, 1), (16.5, .66, .5, 1)],
+      fix=dict(exp=.95, con=1.06), close_bars=13),
+ # PAYOFF 21.6-30.0
+ dict(id=14, name="the-drop",        src="DJI_0123", beats=5,
+      time=[(0, 42.4), (1, 45.4)],
+      crop=[(41, .45, .5, 1), (43.5, .45, .5, 1), (46.5, .60, .5, 1), (47.6, .62, .5, 1)],
+      fix=dict(con=1.06), flash=True),
+ dict(id=16, name="silhouette",      src="DJI_0118", beats=3,
+      time=[(0, 57.2), (1, 59.0)],
+      crop=[(57, .78, .5, 1), (58, .64, .5, 1), (59.2, .62, .5, 1)],
+      fix=dict(temp=.02), to_white=6),
+ dict(id=17, name="lake-sunset",     src="DJI_0104", beats=2,
+      time=[(0, 16.8), (1, 18.3)], crop=[(0, .5, .5, 1)], track_sun=True,
+      fix=dict(temp=.03), from_white=9, fade_out=7),
+ photo(36, "aurora", "IMG_1900", [(0, .5, .47, 1.0), (1, .5, .45, 1.08)], dict(sat=1.05), beats=4,
+       from_black=7),
+]
+VIRAL_MODE = "--cut" in sys.argv and sys.argv[sys.argv.index("--cut") + 1] == "viral"
+if VIRAL_MODE:
+    SHOTS = VIRAL
+    BUILD = os.path.join(BUILD, "viral")
+    TITLE_IN = TITLE_OUT = -1          # type is drawn in HyperFrames
+
+
 def nframes(s):
     return int(round(s["beats"] * BEAT))
 
@@ -359,11 +428,11 @@ def render_shot(shot):
             zmuls = [1 + .5 * k ** 2 * (1 + j * .15) for j in range(4)]
         acc = None; wsum = 0.0
         spd = (T[n + 1] - T[n]) * FPS
-        if spd < .9:                                        # slowed (tracked shot): blend neighbours
+        if still:                                             # photo: one crisp frame, moving crop
+            parts = [(n / max(n_out - 1, 1), 1.0)]
+        elif spd < .9:                                        # slowed (tracked shot): blend neighbours
             i0 = np.floor(a); fr = a - i0
             parts = [(i0, 1 - fr), (i0 + 1, fr)] if fr > .02 else [(i0, 1.0)]
-        elif still:
-            parts = [(n / max(n_out - 1, 1), 1.0)]
         elif spd < 2.5:                                     # near real-time: one crisp frame
             parts = [(a, 1.0)]
         else:                                                 # sped up: integrate = natural motion blur
@@ -406,6 +475,27 @@ def render_shot(shot):
     return shot["id"]
 
 
+def export_viral_shots():
+    import json
+    dst = os.path.join(HERE, "tiktok", "assets", "shots")
+    os.makedirs(dst, exist_ok=True)
+    t, man = 0, []
+    for i, s in enumerate(SHOTS):
+        n = nframes(s)
+        name = f"{i:02d}-{s['name']}.mp4"
+        subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i",
+            os.path.join(BUILD, f"shot{s['id']:02d}.mkv"), "-frames:v", str(n), "-c:v", "libx264",
+            "-preset", "slow", "-crf", "15", "-g", "15", "-bf", "0", "-pix_fmt", "yuv420p",
+            "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
+            "-movflags", "+faststart", "-an", os.path.join(dst, name)])
+        man.append(dict(file=f"assets/shots/{name}", name=s["name"], start=round(t / FPS, 4),
+                        duration=round(n / FPS, 4)))
+        t += n
+    with open(os.path.join(dst, "shots.json"), "w") as f:
+        json.dump(dict(total=t / FPS, shots=man), f, indent=1)
+    print("exported", len(man), "shots,", t / FPS, "s")
+
+
 def main():
     os.makedirs(BUILD, exist_ok=True); os.makedirs(OUT, exist_ok=True)
     only = None
@@ -415,6 +505,9 @@ def main():
     with Pool(4) as p:
         for sid in p.imap_unordered(render_shot, todo):
             print("rendered shot", sid, flush=True)
+    if VIRAL_MODE:
+        export_viral_shots()
+        return
     lst = os.path.join(BUILD, "concat.txt")
     with open(lst, "w") as f:
         for s in SHOTS:

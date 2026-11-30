@@ -1,0 +1,155 @@
+{
+ "total": 30.0,
+ "shots": [
+  {
+   "file": "assets/shots/00-hook-ice-curtain.mp4",
+   "name": "hook-ice-curtain",
+   "start": 0.0,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/01-flash-copy_19AB.mp4",
+   "name": "flash-copy_19AB",
+   "start": 1.2,
+   "duration": 0.2
+  },
+  {
+   "file": "assets/shots/02-flash-IMG_2701.mp4",
+   "name": "flash-IMG_2701",
+   "start": 1.4,
+   "duration": 0.2
+  },
+  {
+   "file": "assets/shots/03-flash-DJI_0123.mp4",
+   "name": "flash-DJI_0123",
+   "start": 1.6,
+   "duration": 0.2
+  },
+  {
+   "file": "assets/shots/04-flash-IMG_2014.mp4",
+   "name": "flash-IMG_2014",
+   "start": 1.8,
+   "duration": 0.2
+  },
+  {
+   "file": "assets/shots/05-flash-DJI_0118.mp4",
+   "name": "flash-DJI_0118",
+   "start": 2.0,
+   "duration": 0.2
+  },
+  {
+   "file": "assets/shots/06-flash-IMG_1900.mp4",
+   "name": "flash-IMG_1900",
+   "start": 2.2,
+   "duration": 0.2
+  },
+  {
+   "file": "assets/shots/07-road-hyperlapse.mp4",
+   "name": "road-hyperlapse",
+   "start": 2.4,
+   "duration": 2.4
+  },
+  {
+   "file": "assets/shots/08-drone-setup.mp4",
+   "name": "drone-setup",
+   "start": 4.8,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/09-takeoff-reveal.mp4",
+   "name": "takeoff-reveal",
+   "start": 6.0,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/10-car-follow.mp4",
+   "name": "car-follow",
+   "start": 7.2,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/11-watch-compass.mp4",
+   "name": "watch-compass",
+   "start": 8.4,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/12-arms-open.mp4",
+   "name": "arms-open",
+   "start": 9.6,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/13-glacier-arms.mp4",
+   "name": "glacier-arms",
+   "start": 10.8,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/14-snowmobile-convoy.mp4",
+   "name": "snowmobile-convoy",
+   "start": 12.0,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/15-kerid-crater.mp4",
+   "name": "kerid-crater",
+   "start": 13.2,
+   "duration": 1.8
+  },
+  {
+   "file": "assets/shots/16-seljalandsfoss.mp4",
+   "name": "seljalandsfoss",
+   "start": 15.0,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/17-huddle.mp4",
+   "name": "huddle",
+   "start": 16.2,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/18-crew-truck.mp4",
+   "name": "crew-truck",
+   "start": 17.4,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/19-gullfoss-reveal.mp4",
+   "name": "gullfoss-reveal",
+   "start": 18.6,
+   "duration": 1.8
+  },
+  {
+   "file": "assets/shots/20-canyon-glide.mp4",
+   "name": "canyon-glide",
+   "start": 20.4,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/21-the-drop.mp4",
+   "name": "the-drop",
+   "start": 21.6,
+   "duration": 3.0
+  },
+  {
+   "file": "assets/shots/22-silhouette.mp4",
+   "name": "silhouette",
+   "start": 24.6,
+   "duration": 1.8
+  },
+  {
+   "file": "assets/shots/23-lake-sunset.mp4",
+   "name": "lake-sunset",
+   "start": 26.4,
+   "duration": 1.2
+  },
+  {
+   "file": "assets/shots/24-aurora.mp4",
+   "name": "aurora",
+   "start": 27.6,
+   "duration": 2.4
+  }
+ ]
+}

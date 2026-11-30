@@ -1,0 +1,47 @@
+<template>
+  <style>
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond.ttf"); font-weight: 300 700; font-style: normal; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/CormorantGaramond-Italic.ttf"); font-weight: 300 700; font-style: italic; }
+    #root { position: absolute; inset: 0; }
+    #title-word { position: absolute; left: 120px; right: 120px; top: 440px; height: 200px; }
+    #title-word .face {
+      position: absolute; left: 0; right: 0; top: 0; text-align: center; color: #F7F5F0;
+      text-shadow: 0 3px 22px rgba(8, 14, 22, 0.5), 0 1px 3px rgba(8, 14, 22, 0.3);
+      white-space: nowrap; opacity: 0;
+    }
+    #title-f1 { font-family: "Inter", sans-serif; font-weight: 900; font-size: 136px; letter-spacing: -0.02em; top: 30px; }
+    #title-f2 { font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 500; font-size: 168px; letter-spacing: 0.02em; top: 8px; }
+    #title-f3 { font-family: "League Gothic", sans-serif; font-size: 196px; letter-spacing: 0.04em; top: 0; }
+    #title-f4 { font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 600; font-size: 168px; letter-spacing: 0.06em; top: 8px; }
+    #title-f5 { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 150px; letter-spacing: 0.16em; top: 16px; padding-left: 0.16em; }
+    #title-sub {
+      position: absolute; left: 120px; right: 120px; top: 660px; text-align: center;
+      font-family: "Inter", sans-serif; font-weight: 700; font-size: 30px; letter-spacing: 0.32em;
+      padding-left: 0.32em; color: #F7F5F0; text-shadow: 0 2px 14px rgba(8, 14, 22, 0.6);
+    }
+  </style>
+  <div id="root" data-composition-id="title" data-width="1080" data-height="1920">
+    <div id="title-word" class="clip" data-start="0" data-duration="2.4" data-track-index="0" data-layout-allow-overlap>
+      <div class="face" id="title-f1">ICELAND</div>
+      <div class="face" id="title-f2">Iceland</div>
+      <div class="face" id="title-f3">ICELAND</div>
+      <div class="face" id="title-f4">Iceland</div>
+      <div class="face" id="title-f5">ICELAND</div>
+    </div>
+    <div id="title-sub" class="clip" data-start="0.6" data-duration="1.8" data-track-index="1">
+      <span id="title-sub-text">A WINTER ROAD TRIP</span>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // a new typeface every 4 frames (ref A), then it lands and holds dead still
+    const faces = ["#title-f1", "#title-f2", "#title-f3", "#title-f4", "#title-f5"];
+    faces.forEach((f, i) => {
+      tl.set(f, { opacity: 1 }, i * 4 / 30);
+      if (i < faces.length - 1) tl.set(f, { opacity: 0 }, (i + 1) * 4 / 30);
+    });
+    tl.fromTo("#title-sub-text", { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "expo.out" }, 0.6);
+    window.__timelines["title"] = tl;
+  </script>
+</template>

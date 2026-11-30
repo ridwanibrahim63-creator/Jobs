@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #cta-text {
+      position: absolute; left: 120px; right: 192px; top: 360px;
+      font-family: "Inter", sans-serif; font-weight: 900; font-size: 74px; line-height: 1.04;
+      letter-spacing: -0.02em; color: #F7F5F0; text-shadow: 0 3px 22px rgba(4, 8, 12, 0.6);
+    }
+    #cta-text .w { display: inline-block; }
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <div id="cta-text" class="clip" data-start="0" data-duration="2.4" data-track-index="0">
+      <div><span class="w" id="cta-w1">Save</span> <span class="w" id="cta-w2">this</span> <span class="w" id="cta-w3">for</span></div>
+      <div><span class="w" id="cta-w4">your</span> <span class="w" id="cta-w5">Iceland</span> <span class="w" id="cta-w6">trip</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(["#cta-w1", "#cta-w2", "#cta-w3", "#cta-w4", "#cta-w5", "#cta-w6"],
+      { opacity: 0, filter: "blur(8px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "expo.out", stagger: 0.067 }, 0.15);
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

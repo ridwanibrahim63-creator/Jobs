@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    .tag {
+      position: absolute; left: 120px; top: 1150px; display: flex; align-items: center; gap: 16px;
+      font-family: "Inter", sans-serif; font-weight: 700; font-size: 48px; letter-spacing: -0.005em;
+      color: #F7F5F0; text-shadow: 0 2px 16px rgba(8, 14, 22, 0.65), 0 1px 2px rgba(8, 14, 22, 0.4);
+    }
+    .tag .pin { width: 34px; height: 45px; flex: none; filter: drop-shadow(0 2px 6px rgba(8, 14, 22, 0.5)); }
+    .tag .in { display: flex; align-items: center; gap: 16px; }
+  </style>
+  <div id="root" data-composition-id="places" data-width="1080" data-height="1920">
+    <div id="tag-glacier" class="clip tag" data-start="0.08" data-duration="1.07" data-track-index="0">
+      <div class="in" id="tag-glacier-in">
+        <svg class="pin" viewBox="0 0 30 40"><path d="M15 1C7.3 1 1 7.2 1 14.8 1 25.5 15 39 15 39s14-13.5 14-24.2C29 7.2 22.7 1 15 1z" fill="#8EEBEC"/><circle cx="15" cy="15" r="5.5" fill="#0E1A22"/></svg>
+        <span>Glacier snowmobiling</span>
+      </div>
+    </div>
+    <div id="tag-kerid" class="clip tag" data-start="1.35" data-duration="1.55" data-track-index="0">
+      <div class="in" id="tag-kerid-in">
+        <svg class="pin" viewBox="0 0 30 40"><path d="M15 1C7.3 1 1 7.2 1 14.8 1 25.5 15 39 15 39s14-13.5 14-24.2C29 7.2 22.7 1 15 1z" fill="#8EEBEC"/><circle cx="15" cy="15" r="5.5" fill="#0E1A22"/></svg>
+        <span>Kerið crater</span>
+      </div>
+    </div>
+    <div id="tag-selja" class="clip tag" data-start="3.08" data-duration="1.04" data-track-index="0">
+      <div class="in" id="tag-selja-in">
+        <svg class="pin" viewBox="0 0 30 40"><path d="M15 1C7.3 1 1 7.2 1 14.8 1 25.5 15 39 15 39s14-13.5 14-24.2C29 7.2 22.7 1 15 1z" fill="#8EEBEC"/><circle cx="15" cy="15" r="5.5" fill="#0E1A22"/></svg>
+        <span>Seljalandsfoss</span>
+      </div>
+    </div>
+    <div id="tag-gullfoss" class="clip tag" data-start="6.75" data-duration="1.55" data-track-index="0">
+      <div class="in" id="tag-gullfoss-in">
+        <svg class="pin" viewBox="0 0 30 40"><path d="M15 1C7.3 1 1 7.2 1 14.8 1 25.5 15 39 15 39s14-13.5 14-24.2C29 7.2 22.7 1 15 1z" fill="#8EEBEC"/><circle cx="15" cy="15" r="5.5" fill="#0E1A22"/></svg>
+        <span>Gullfoss</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // [start, duration] local to this scene; arrive by blur, leave by blur, still in between
+    [["#tag-glacier-in", 0.08, 1.07], ["#tag-kerid-in", 1.35, 1.55],
+     ["#tag-selja-in", 3.08, 1.04], ["#tag-gullfoss-in", 6.75, 1.55]].forEach(([id, s, d]) => {
+      tl.fromTo(id, { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "expo.out" }, s);
+      tl.to(id, { opacity: 0, filter: "blur(6px)", duration: 0.12, ease: "power2.in" }, s + d - 0.15);
+    });
+    window.__timelines["places"] = tl;
+  </script>
+</template>
